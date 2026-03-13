@@ -1,5 +1,6 @@
 # Fördermitteldatenbank Crawler
 
+Die Readme ist über KI entworfen und wird beizeiten angepasst.
 Lädt Förderprogramme von [foerderdatenbank.de](https://www.foerderdatenbank.de) herunter und exportiert sie in ein frei wählbares Format.
 
 ## Voraussetzungen
